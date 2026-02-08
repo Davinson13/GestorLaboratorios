@@ -1,5 +1,5 @@
 import { NavLink, useNavigate } from 'react-router-dom'
-import { clearToken } from '../lib/api'
+import { clearTokens } from '../lib/api'
 
 const linkBase = 'block rounded-lg px-3 py-2 text-sm font-medium'
 
@@ -7,7 +7,7 @@ export default function Sidebar() {
   const navigate = useNavigate()
 
   function logout() {
-    clearToken()
+    clearTokens()
     navigate('/login')
   }
 

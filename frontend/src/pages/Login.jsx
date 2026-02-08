@@ -19,7 +19,8 @@ export default function Login() {
         body: { email, password },
         auth: false
       })
-      setToken(r.token)
+      // Backend devuelve { accessToken, user }
+      setToken(r.accessToken)
       navigate('/reservas')
     } catch (err) {
       setError(err.message || 'Error')
